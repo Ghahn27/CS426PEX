@@ -140,8 +140,8 @@ class TestParser
             Start s = p.Parse(); //parse tree
 
             // create semantic analyzer and apply it to the parse tree
-            SemanticAnalyzer sa = new SemanticAnalyzer();
-            s.Apply(sa);
+            //SemanticAnalyzer sa = new SemanticAnalyzer();
+            //s.Apply(sa);
 
             if (sa.ErrorCount > 0)
             {
