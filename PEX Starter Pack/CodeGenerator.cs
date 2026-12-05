@@ -57,5 +57,29 @@ namespace CS426.analysis
             WriteLine("\n\tret");
             WriteLine("}");
         }
+
+        //int x;
+        public override void OutADeclarationStatement(ADeclarationStatement node)
+        {
+            // not sure about below line 
+            WriteLine("\t // Declaring Variable " + node.GetDeclareStatement().ToString());
+            Write("\t.locals init (");
+            if (node.GetType().ToString() == "int")
+            {
+                Write("int32 ");
+            }
+            else
+            {
+                Write(node.GetType().ToString() + " ");
+            }
+
+            WriteLine(node.GetDeclareStatement().ToString() + ")\n");
+        }
+
+        public override void OutAIntOperand(AIntOperand node)
+        {
+            WriteLine("\tldc.i4 " + node.GetInteger().ToString());
+        }
+
     }
 }

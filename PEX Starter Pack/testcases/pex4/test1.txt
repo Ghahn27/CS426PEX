@@ -1,3 +1,4 @@
 MARCH {
-
+    INF x;
+    x -> 5;
 }

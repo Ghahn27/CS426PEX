@@ -9,6 +9,10 @@
 	.maxstack 128
 	.entrypoint
 
+	 // Declaring Variable INF x ; 
+	.locals init (CS426.node.ADeclarationStatement INF x ; )
+
+	ldc.i4 5 
 
 	ret
 }
