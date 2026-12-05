@@ -1,4 +1,5 @@
-﻿using System;
+﻿using CS426.node;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -27,6 +28,34 @@ namespace CS426.analysis
         {
             Console.WriteLine(TextToWrite);
             _output.WriteLine(TextToWrite);
+        }
+
+        public override void InAProgram(AProgram node)
+        {
+            WriteLine(".assembly extern mscorlib{}");
+            WriteLine(".assembly 'ARMY STUFF'");
+            WriteLine("{\n\t.ver 1:0:1:0\n}\n");
+        }
+
+        public override void OutAProgram(AProgram node)
+        {
+            _output.Close();
+
+            Console.WriteLine("\n\n");
+        }
+
+        public override void InAMainProc(AMainProc node)
+        {
+            WriteLine(".method public static void main() cil managed");
+            WriteLine("{");
+            WriteLine("\t.maxstack 128");
+            WriteLine("\t.entrypoint\n");
+        }
+
+        public override void OutAMainProc(AMainProc node)
+        {
+            WriteLine("\n\tret");
+            WriteLine("}");
         }
     }
 }
