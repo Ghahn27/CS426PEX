@@ -1,0 +1,290 @@
+~ ------------------------------------------------------------
+~ PEX 4 Code Generation Test
+~ Translation of pex4testcases.cs into ArmyLanguage
+~ Procedures are declared before they are called, so Test7 comes
+~ before Test6 and Test9 comes before Test8.
+~ ------------------------------------------------------------
+
+~ ------------------------------------------------------------
+~ Variable Declaration Test
+~ ------------------------------------------------------------
+MISSION Test1() {
+    Print_String("Variable Declaration Test");
+    Print_Newline();
+
+    ~ Declares a bunch of variables
+    INF i;
+    FA f1;
+    FA f2;
+    CBRN s;
+    i -> 1;
+    f1 -> -2.3;
+    f2 -> 3.4e5;
+    s -> "hello world";
+
+    ~ Print out the variables
+    Print_String("  i = ");
+    Print_Integer(i);
+    Print_Newline();
+    Print_String("  f1 = ");
+    Print_Float(f1);
+    Print_Newline();
+    Print_String("  f2 = ");
+    Print_Float(f2);
+    Print_Newline();
+    Print_String("  s = ");
+    Print_String(s);
+    Print_Newline();
+    Print_Newline();
+}
+
+~ ------------------------------------------------------------
+~ Variable Assignment Test
+~ ------------------------------------------------------------
+MISSION Test2() {
+    Print_String("Variable Assignment Test");
+    Print_Newline();
+
+    INF x;
+    FA y;
+    CBRN s;
+    x -> 0;
+    y -> 1.2;
+    s -> "original string";
+
+    Print_String("  x (before): ");
+    Print_Integer(x);
+    Print_Newline();
+    Print_String("  y (before): ");
+    Print_Float(y);
+    Print_Newline();
+    Print_String("  s (before): ");
+    Print_String(s);
+    Print_Newline();
+
+    x -> 12345;
+    y -> -6.789;
+    s -> "dog goes \"woof\", cat goes \"meow\", but what does the fox say \\sarcasm";
+
+    Print_String("  x (after): ");
+    Print_Integer(x);
+    Print_Newline();
+    Print_String("  y (after): ");
+    Print_Float(y);
+    Print_Newline();
+    Print_String("  s (after): ");
+    Print_String(s);
+    Print_Newline();
+    Print_Newline();
+}
+
+~ ------------------------------------------------------------
+~ Math Operation Test
+~ ------------------------------------------------------------
+MISSION Test3() {
+    Print_String("Math Operation Test");
+    Print_Newline();
+
+    ~ Testing Integers
+    INF x;
+    x -> 5 - 4 + 4;
+    x -> x * 2 / 2;
+    x -> (x * x) * (5 - 5);
+    Print_String("  x = ");
+    Print_Integer(x);
+    Print_Newline();
+
+    ~ Testing Floats (don't worry if the rounding is a little off)
+    FA y;
+    y -> 10.44 + 9.79 - 10.115;
+    y -> -(y * (2.0 / 1.0));
+    Print_String("  y = ");
+    Print_Float(y);
+    Print_Newline();
+
+    Print_Newline();
+}
+
+~ ------------------------------------------------------------
+~ Relational Operators
+~ ------------------------------------------------------------
+MISSION Test4() {
+    Print_String("Relational Operator Test");
+    Print_Newline();
+
+    TLP (5 > 2) {
+        Print_String("  Greater than works");
+        Print_Newline();
+    }
+
+    TLP (2 < 5) {
+        Print_String("  Less than works");
+        Print_Newline();
+    }
+
+    TLP (4 ->= 4) {
+        Print_String("  Greater than or equal works");
+        Print_Newline();
+    }
+
+    TLP (4 <-= 4) {
+        Print_String("  Less than or equal works");
+        Print_Newline();
+    }
+
+    TLP (5.0 --> 5.0) {
+        Print_String("  Equals works");
+        Print_Newline();
+    }
+
+    TLP (2.5 #--> 3.0) {
+        Print_String("  Not Equals works");
+        Print_Newline();
+    }
+
+    Print_Newline();
+}
+
+~ ------------------------------------------------------------
+~ Boolean Operators
+~ ------------------------------------------------------------
+MISSION Test5() {
+    Print_String("Boolean Operator Test");
+    Print_Newline();
+
+    TLP (1 < 2 & 2 < 3) {
+        Print_String("  And works");
+        Print_Newline();
+    }
+
+    TLP (2 < 1 | 2 < 2 | -3 > -10) {
+        Print_String("  Or works");
+        Print_Newline();
+    }
+
+    TLP (#(2 < 1)) {
+        Print_String("  Not works");
+        Print_Newline();
+    }
+
+    Print_Newline();
+}
+
+~ ------------------------------------------------------------
+~ Control Structures:  Nested If Statements
+~ ------------------------------------------------------------
+MISSION Test7() {
+    Print_String("Nested If Statement Test");
+    Print_Newline();
+
+    TLP (3 > 2) {
+        TLP (5 < 4) {
+            Print_String("  Nested If Statement Fails");
+            Print_Newline();
+        } CAVEAT {
+            Print_String("  Nested If Statement Passes");
+            Print_Newline();
+        }
+    }
+
+    Print_Newline();
+}
+
+~ ------------------------------------------------------------
+~ Control Structures:  If Statements
+~ ------------------------------------------------------------
+MISSION Test6() {
+    Print_String("If Statement Test");
+    Print_Newline();
+
+    TLP (1.0 + 1.0 < 3.0) {
+        Print_String("  If (true) Statement Passes");
+        Print_Newline();
+    } CAVEAT {
+        Print_String("  If (true) Statement Fails");
+        Print_Newline();
+    }
+
+    TLP (5.0 * 3.0 < 1.0) {
+        Print_String("  If (false) Statement Fails");
+        Print_Newline();
+    } CAVEAT {
+        Print_String("  If (false) Statement Passes");
+        Print_Newline();
+    }
+
+    Print_Newline();
+
+    ~ Testing to See if Function Calls within a Function Work
+    Test7();
+}
+
+~ ------------------------------------------------------------
+~ Control Structures:  Nested While Statements
+~ ------------------------------------------------------------
+MISSION Test9() {
+    Print_String("Nested While Loop Test");
+    Print_Newline();
+
+    INF x;
+    INF y;
+    x -> 0;
+    y -> 0;
+
+    STX (y < 3) {
+        STX (x < 3) {
+            Print_String("  ");
+            Print_Integer(x);
+            Print_String(", ");
+            Print_Integer(y);
+            Print_Newline();
+            x -> x + 1;
+        }
+        x -> 0;
+        y -> y + 1;
+    }
+
+    Print_String("  Loop Complete");
+    Print_Newline();
+    Print_Newline();
+}
+
+~ ------------------------------------------------------------
+~ Control Structures:  While Statements
+~ ------------------------------------------------------------
+MISSION Test8() {
+    Print_String("While Loop Test");
+    Print_Newline();
+
+    INF i;
+    i -> 0;
+
+    STX (i < 10) {
+        Print_String("  ");
+        Print_Integer(i);
+        Print_Newline();
+        i -> i + 1;
+    }
+
+    Print_String("  Loop Complete");
+    Print_Newline();
+    Print_Newline();
+
+    ~ Testing to See if Function Calls within a Function Work
+    Test9();
+}
+
+~ ------------------------------------------------------------
+~ Main Program
+~ ------------------------------------------------------------
+MARCH {
+    Test1();
+    Test2();
+    Test3();
+    Test4();
+    Test5();
+    Test6();
+    ~ Test 7 Is Called in Test6()
+    Test8();
+    ~ Test 9 is Called in Test8()
+}

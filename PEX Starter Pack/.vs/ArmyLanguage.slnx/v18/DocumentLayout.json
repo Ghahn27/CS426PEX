@@ -1,25 +1,36 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\",
+  "WorkspaceRootPath": "C:\\CS426\\PEX Starter Pack\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|c:\\code\\pex_4\\cs426pex\\pex starter pack\\codegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|C:\\CS426\\PEX Starter Pack\\codegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|solutionrelative:codegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|c:\\cs426\\pex starter pack\\pex_language.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|solutionrelative:pex_language.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|C:\\CS426\\PEX Starter Pack\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|C:\\CS426\\PEX Starter Pack\\definition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|solutionrelative:definition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|ArmyLanguage||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\nodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|C:\\CS426\\PEX Starter Pack\\nodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|solutionrelative:nodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\definition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|solutionrelative:definition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|c:\\cs426\\pex starter pack\\testcases\\pex4\\test1.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|solutionrelative:testcases\\pex4\\test1.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59587D39-E6DF-ABE5-CA4F-5B11796B1E6B}|ArmyLanguage.csproj|c:\\cs426\\pex starter pack\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|6185191f-1008-4fb2-a715-3a4e4f27e610"
     }
   ],
   "DocumentGroupContainers": [
@@ -29,67 +40,104 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PEX_LANGUAGE.txt",
+              "DocumentMoniker": "C:\\CS426\\PEX Starter Pack\\PEX_LANGUAGE.txt",
+              "RelativeDocumentMoniker": "PEX_LANGUAGE.txt",
+              "ToolTip": "C:\\CS426\\PEX Starter Pack\\PEX_LANGUAGE.txt",
+              "RelativeToolTip": "PEX_LANGUAGE.txt",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-06T20:59:53.698Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "test1.txt",
+              "DocumentMoniker": "C:\\CS426\\PEX Starter Pack\\testcases\\pex4\\test1.txt",
+              "RelativeDocumentMoniker": "testcases\\pex4\\test1.txt",
+              "ToolTip": "C:\\CS426\\PEX Starter Pack\\testcases\\pex4\\test1.txt",
+              "RelativeToolTip": "testcases\\pex4\\test1.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-06T20:48:02.837Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "CodeGenerator.cs",
-              "DocumentMoniker": "C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\CodeGenerator.cs",
+              "DocumentMoniker": "C:\\CS426\\PEX Starter Pack\\CodeGenerator.cs",
               "RelativeDocumentMoniker": "CodeGenerator.cs",
-              "ToolTip": "C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\CodeGenerator.cs",
+              "ToolTip": "C:\\CS426\\PEX Starter Pack\\CodeGenerator.cs",
               "RelativeToolTip": "CodeGenerator.cs",
-              "ViewState": "AgIAADsAAAAAAAAAAAAiwFUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAEUAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-05T19:16:26.147Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "main.cs",
-              "DocumentMoniker": "C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\main.cs",
-              "RelativeDocumentMoniker": "main.cs",
-              "ToolTip": "C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\main.cs",
-              "RelativeToolTip": "main.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-06T03:09:05.925Z"
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ArmyLanguage",
-              "DocumentMoniker": "C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\ArmyLanguage.csproj",
-              "RelativeDocumentMoniker": "ArmyLanguage.csproj",
-              "ToolTip": "C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\ArmyLanguage.csproj",
-              "RelativeToolTip": "ArmyLanguage.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-05T19:15:28.439Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "nodes.cs",
-              "DocumentMoniker": "C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\nodes.cs",
-              "RelativeDocumentMoniker": "nodes.cs",
-              "ToolTip": "C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\nodes.cs",
-              "RelativeToolTip": "nodes.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "main.cs",
+              "DocumentMoniker": "C:\\CS426\\PEX Starter Pack\\main.cs",
+              "RelativeDocumentMoniker": "main.cs",
+              "ToolTip": "C:\\CS426\\PEX Starter Pack\\main.cs",
+              "RelativeToolTip": "main.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAwAsAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-13T00:17:12.099Z"
+              "WhenOpened": "2026-10-06T03:09:05.925Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Definition.cs",
-              "DocumentMoniker": "C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\Definition.cs",
-              "RelativeDocumentMoniker": "Definition.cs",
-              "ToolTip": "C:\\Code\\PEX_4\\CS426PEX\\PEX Starter Pack\\Definition.cs",
-              "RelativeToolTip": "Definition.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Title": "ArmyLanguage",
+              "DocumentMoniker": "C:\\CS426\\PEX Starter Pack\\ArmyLanguage.csproj",
+              "RelativeDocumentMoniker": "ArmyLanguage.csproj",
+              "ToolTip": "C:\\CS426\\PEX Starter Pack\\ArmyLanguage.csproj",
+              "RelativeToolTip": "ArmyLanguage.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-05T19:15:28.439Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "nodes.cs",
+              "DocumentMoniker": "C:\\CS426\\PEX Starter Pack\\nodes.cs",
+              "RelativeDocumentMoniker": "nodes.cs",
+              "ToolTip": "C:\\CS426\\PEX Starter Pack\\nodes.cs",
+              "RelativeToolTip": "nodes.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T23:49:34.9Z"
+              "WhenOpened": "2026-11-13T00:17:12.099Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Definition.cs",
+              "DocumentMoniker": "C:\\CS426\\PEX Starter Pack\\Definition.cs",
+              "RelativeDocumentMoniker": "Definition.cs",
+              "ToolTip": "C:\\CS426\\PEX Starter Pack\\Definition.cs",
+              "RelativeToolTip": "Definition.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T23:49:34.9Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }

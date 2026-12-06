@@ -41,3 +41,9 @@ A variable declared inside a TLP/STX block stays visible for the rest of the pro
 Strings can’t be joined with +.
 
 Change either of those if your assignment requires it.
+
+PEX 4: 
+
+I started from 20:30 and added the code from the video with one error, his GetId().Text function was not appearing on mine. I gave 
+Claude the instructions and the started structures and asked it to finish. https://claude.ai/code/cshk_01Xhma2ub9ve3vE7bMg5GoZz2b4AwqY658c2432JVUpSFb
+It translated the pex4testcases.cs and all passed.
